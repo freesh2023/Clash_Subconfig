@@ -1,6 +1,6 @@
-visa.com
-www.epicgames.com
 sjc01.bestip.l.cd
 sjc02.bestip.l.cd
 sjc03.bestip.l.cd
 sjc04.bestip.l.cd
+visa.com
+www.epicgames.com
