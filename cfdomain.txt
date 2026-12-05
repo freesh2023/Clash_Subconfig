@@ -3,4 +3,6 @@ sjc02.bestip.l.cd
 sjc03.bestip.l.cd
 sjc04.bestip.l.cd
 visa.com
+www.postman.com
+www.5h.com
 www.epicgames.com
